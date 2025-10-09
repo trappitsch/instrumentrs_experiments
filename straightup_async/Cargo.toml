@@ -1,0 +1,8 @@
+[package]
+name = "straightup_async"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+tokio = { version = "1.47.1", features = ["default", "full"] }
+tokio-serial = "5.4.5"
